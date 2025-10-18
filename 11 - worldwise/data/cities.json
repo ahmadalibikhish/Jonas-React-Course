@@ -1,0 +1,96 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": "73930385"
+    },
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": "17806751"
+    },
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": "98443197"
+    },
+    {
+      "cityName": "Barcelona",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": "98443198"
+    },
+    {
+      "id": "f171",
+      "cityName": "Burguillos de Toledo",
+      "country": "Spain",
+      "date": "2025-08-07T04:44:08.656Z",
+      "notes": "",
+      "position": {
+        "lat": "39.76822565553517",
+        "lng": "-3.9969455208084486"
+      }
+    },
+    {
+      "id": "64a6",
+      "cityName": "Over Staveley",
+      "country": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "date": "2025-08-07T04:49:56.429Z",
+      "notes": "test",
+      "position": {
+        "lat": "54.40614309031968",
+        "lng": "-2.808862520564122"
+      }
+    },
+    {
+      "id": "2a00",
+      "cityName": "London",
+      "country": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "date": "2025-08-08T15:33:07.750Z",
+      "notes": "",
+      "position": {
+        "lat": "51.477948288681525",
+        "lng": "0.00008461697218908881"
+      }
+    },
+    {
+      "id": "8dca",
+      "cityName": "Beynes",
+      "country": "France",
+      "date": "2025-08-08T15:33:47.956Z",
+      "notes": "",
+      "position": {
+        "lat": "48.85957023713386",
+        "lng": "1.9116822658923118"
+      }
+    }
+  ]
+}
